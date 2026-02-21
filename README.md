@@ -123,7 +123,7 @@ HRMS/
 
 ## 👥 Team Null Vector
 
-Built with ❤️ for Hackathon 2026
+Built for effective management of human resources
 
 ---
 
